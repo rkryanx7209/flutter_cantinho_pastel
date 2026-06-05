@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291811362632",
+    "project_id": "cantinho-pastel",
+    "storage_bucket": "cantinho-pastel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291811362632:android:01d164b29d9cf7a1b4157d",
+        "android_client_info": {
+          "package_name": "com.seuapp.cantinho_pastel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0s5EtuJsvcwY45gD7B875wqazzGL0P7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
